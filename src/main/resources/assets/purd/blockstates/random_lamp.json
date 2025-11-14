@@ -1,0 +1,10 @@
+{
+    "variants": {
+        "lit=false": {
+            "model": "purd:block/random_lamp"
+        },
+        "lit=true": {
+            "model": "purd:block/random_lamp_on"
+        }
+    }
+}
