@@ -1,5 +1,6 @@
 {
   "itemGroup.purd_functional": "Purd Functional Items",
   "itemGroup.purd_decorative": "Purd Decorative Items",
-  "block.purd.random_lamp": "Random Lamp"
+  "block.purd.random_lamp": "Random Lamp",
+  "item.purd.dice": "Dice"
 }

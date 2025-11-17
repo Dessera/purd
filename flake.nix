@@ -21,6 +21,7 @@
                 nixfmt-rfc-style
                 gradle
                 openjdk21
+                kotlin
               ];
 
               NIX_LD_LIBRARY_PATH = lib.makeLibraryPath (

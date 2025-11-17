@@ -1,5 +1,6 @@
 {
     "itemGroup.purd_functional": "Purd 功能性物品",
     "itemGroup.purd_decorative": "Purd 装饰性物品",
-    "block.purd.random_lamp": "随机灯"
+    "block.purd.random_lamp": "随机灯",
+    "item.purd.dice": "骰子"
 }

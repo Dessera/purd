@@ -1,4 +1,4 @@
-package com.dessera.purd.content;
+package com.dessera.purd.content.random;
 
 import javax.annotation.Nullable;
 import com.dessera.purd.defs.PurdBlockStateProperties;
@@ -22,11 +22,8 @@ public class RandomLampBlock extends RedstoneLampBlock {
     @Override
     public BlockState getStateForPlacement(BlockPlaceContext context) {
         var rng = context.getLevel().getRandom();
-        return defaultBlockState()
-                .setValue(LIT,
-                        Boolean.valueOf(context.getLevel()
-                                .hasNeighborSignal(context.getClickedPos())))
-                .setValue(LIGHT_LEVEL, rng.nextIntBetweenInclusive(0, 15));
+        return super.getStateForPlacement(context).setValue(LIGHT_LEVEL,
+                rng.nextIntBetweenInclusive(0, 15));
     }
 
     @Override

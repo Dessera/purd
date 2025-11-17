@@ -2,6 +2,7 @@ package com.dessera.purd;
 
 import org.slf4j.Logger;
 import com.dessera.purd.defs.PurdCreativeTabs;
+import com.dessera.purd.defs.PurdItems;
 import com.dessera.purd.defs.PurdBlocks;
 import com.mojang.logging.LogUtils;
 import com.tterrag.registrate.Registrate;
@@ -25,6 +26,7 @@ public class Purd {
 
     public Purd(IEventBus modEventBus, ModContainer modContainer) {
         PurdBlocks.register(modEventBus);
+        PurdItems.register(modEventBus);
         PurdCreativeTabs.register(modEventBus);
 
         Config.register(modContainer);
